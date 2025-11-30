@@ -1,0 +1,5 @@
+
+
+D:\proj\my-vaccine-apicls> docker run -e 'ACCEPT_EULA=Y' -e 'SA_PASSWORD=Abc.123456' -p 1433:1433 --name sqlserver -d mcr.microsoft.com/mssql/server:latest
+
+ D:\proj\my-vaccine-api\MyVaccineAppSln> .\install-myvaccine.bat     
